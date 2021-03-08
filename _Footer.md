@@ -1,1 +1,1 @@
-Created by Lijun | [LinkedIn](https://www.linkedin.com/in/lijun-gan/) | [GitHub](https://github.com/Lijun-Gan)
+Created by Lijun Gan | [LinkedIn](https://www.linkedin.com/in/lijun-gan/) | [GitHub](https://github.com/Lijun-Gan)
