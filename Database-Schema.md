@@ -22,6 +22,17 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+## Carts
+
+| Column Name | Data Type |             Details            |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| book_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
 ## Books
 
 |  Column Name | Data Type |             Details            |
