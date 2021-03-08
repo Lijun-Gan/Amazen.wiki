@@ -7,3 +7,15 @@
 | session_token   | string   | not null, indexed, unique |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
+
+## reviews
+| Column Name | Data Type |             Details            |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| body        | text      | not null                       |
+| rating      | integer   | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| book_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
