@@ -33,3 +33,26 @@
 | release_yr   | integer   | not null                       |
 | price        | integer   | not null                       |
 | publisher_id | integer   | not null, indexed, foreign key |
+
+
+## Picture
+
+| Column Name | Data Type |             Details            |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not null, primary key          |
+| image_url   | string    |                                |
+| book_id     | integer   | not null, indexed, foreign key |
+
+
+## Publisher
+
+| Column Name | Data Type |        Details        |
+|:-----------:|:---------:|:---------------------:|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description | text      |                       |
+| site_url    | string    |                       |
+
+
+
+
