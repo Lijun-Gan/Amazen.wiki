@@ -1,26 +1,26 @@
-Amazen, an Amazon clone, is an online marketplace that allows users to browse, purchase, and review millions of books.
+Amazen, an Amazon clone, is an online marketplace that allows users to browse, purchase, and review textbooks.
 
 ## 1. Hosting on Heroku
 ## 2. New Account Creation, Login, and Guest/Demo Login
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users have to log in in order to use certain features(using the shopping cart, reviewing & purchasing books)
+* Amazen allows users to sign up, sign in, log out
+* Amazen provides a demo login to try the site
+* Amazen requires users to log in in order to use certain features(using the shopping cart, reviewing & purchasing books)
 
 ## 3. Product Search & filter
-* Users can search books by entering text in the search bar
-* Users can filter books by category, average customer review, condition. 
+* Amazen provides a search bar for searching books by entering text
+* Amazen allows users to filter books by category, average customer review, condition. 
 
 ## 4. Individual Book Page
-* Users view book details, photos, editorial reviews, customer reviews about the selected book title
-* Logged in users can add the selected book to their cart
+* Amazen presents individual book details, photos, editorial reviews, customer reviews about the selected book title
+* Amazen allows Logged-in users can add the selected book to their cart
 
 ## 5. Product Reviews 
-* Users can view books' reviews
-* Logged in users can create, edit, or delete the book reviews that they authored
+* Amazen allows any users to view books' reviews
+* Amazon allows logged-in users to create, edit, or delete the book reviews that they authored
 
 ## 6. Shopping Cart
-* Logged in users can keep track of items in their shopping cart.
-* Logged in users can proceed to checkout
+* Amazen allows logged-in users to keep track of items in their shopping cart.
+* Amazen allows logged-in users to proceed to checkout
 
 ## 7. Production README
 
