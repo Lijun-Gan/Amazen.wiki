@@ -46,7 +46,7 @@
 | publisher_id | integer   | not null, indexed, foreign key |
 
 
-## Picture
+## Pictures
 
 | Column Name | Data Type |             Details            |
 |:-----------:|:---------:|:------------------------------:|
@@ -55,7 +55,7 @@
 | book_id     | integer   | not null, indexed, foreign key |
 
 
-## Publisher
+## Publishers
 
 | Column Name | Data Type |        Details        |
 |:-----------:|:---------:|:---------------------:|
