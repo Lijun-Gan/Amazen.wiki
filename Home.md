@@ -5,6 +5,7 @@ Welcome to the Amazen wiki!
 [Amazen App](https://github.com/Lijun-Gan/Amazen)
 
 * [MVP List](https://github.com/Lijun-Gan/Amazen/wiki/MVP-List)
+* [Database Schema](https://github.com/Lijun-Gan/Amazen/wiki/Database-Schema)
 * Sample State
 * Frontend Routes and Components
 * Backend Routes
