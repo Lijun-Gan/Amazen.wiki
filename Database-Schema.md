@@ -1,4 +1,5 @@
 ## Users
+
 | id              | integer  | not null, primary key     |
 |-----------------|----------|---------------------------|
 | username        | string   | not null, indexed, unique |
@@ -8,7 +9,8 @@
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
-## reviews
+## Reviews
+
 | Column Name | Data Type |             Details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
@@ -19,3 +21,15 @@
 | book_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+## Books
+
+|  Column Name | Data Type |             Details            |
+|:------------:|:---------:|:------------------------------:|
+| id           | integer   | not null, primary key          |
+| title        | string    | not null                       |
+| description  | text      |                                |
+| category     | string    |                                |
+| release_yr   | integer   | not null                       |
+| price        | integer   | not null                       |
+| publisher_id | integer   | not null, indexed, foreign key |
