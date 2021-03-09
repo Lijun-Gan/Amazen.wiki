@@ -12,7 +12,7 @@ Amazen, an Amazon clone, is an online marketplace that allows users to browse, p
 * Amazen allows users to filter books by category, average customer review, condition. 
 
 ## 4. Individual Book Page (03/21/2020)
-* Amazen presents individual book details, photos, editorial reviews, customer reviews with the selected book title
+* Amazen presents individual book details, photos, customer reviews with the selected book title
 * Amazen allows Logged-in users can add the selected book to their cart
 
 ## 5. Product Reviews (03/23/2020)
