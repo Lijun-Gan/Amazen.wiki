@@ -12,7 +12,9 @@
       2: {
         id: 2,
         title: "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad One",
-        description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day. James Clear, one of the world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.",
+        description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day. James Clear, one of the 
+        world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, 
+        break bad ones, and master the tiny behaviors that lead to remarkable results.",
         category: "Psychology",
         Publication_date :October 16, 2018,
         author_id: 2,
@@ -69,7 +71,8 @@
       2: {
         id: 2,
         name: "James Clear",
-        biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement. His work has appeared in the New York Times, Entrepreneur, Time, and on CBS This Morning. His website receives millions of visitors each month and hundreds of thousands subscribe to his popular email newsletter at jamesclear.com.",
+        biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement. His work has 
+                  appeared in the New York Times, Entrepreneur, Time, and on CBS This Morning. His website receives millions of visitors each month and hundreds of thousands subscribe to his popular email newsletter at jamesclear.com.",
       }
     },
 
