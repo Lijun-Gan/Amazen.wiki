@@ -116,6 +116,7 @@
     ui: {
       loading: true/false
     },
+
     errors: {
       signIn:[password must be longer than 6 in length].
       signUp: ["Incorrect username/password combination"],
@@ -123,4 +124,5 @@
     },
 
     session: { currentUserId: 6 },
+  },
 }
