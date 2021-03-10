@@ -1,4 +1,5 @@
 {
+
   entities: {
     books: {
       1: {
@@ -43,7 +44,7 @@
         book_id: 2,
         format_id: 3,
         price: 4.99,
-      },
+      }
     },
 
     format: {
@@ -58,7 +59,7 @@
       3: {
         id: 3,
         description: audiobook,
-      },
+      }
     },
 
     authors: {
@@ -71,7 +72,7 @@
         id: 2,
         name: "James Clear",
         biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement.",
-      },
+      }
     },
 
     users: {
@@ -84,7 +85,7 @@
         id: 8,
         username: "lisa88",
         authoredReviewsIds: [2],
-      },
+      }
     },
     reviews: {
       1: {
@@ -111,7 +112,7 @@
         author_id: 8,
         book_id: 1,
       },
-    },
+    }
   },
   
   ui: {
@@ -124,5 +125,5 @@
     reviewForm: ["Review body cannot be blank"],
   },
 
-  session: { currentUserId: 6 },
+  session: { currentUserId: 6 }
 }
