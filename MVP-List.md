@@ -1,4 +1,4 @@
-Amazen, an Amazon clone, is an online marketplace that allows users to browse, purchase, and review textbooks.
+Amazen, an Amazon clone, is an online marketplace that allows users to browse, purchase, and review books.
 
 ## 1. Hosting on Heroku (03/15/2021)
 
