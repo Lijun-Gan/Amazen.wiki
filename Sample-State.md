@@ -44,7 +44,7 @@
         format_id: 3,
         price: 4.99,
       },
-    }
+    },
 
     format: {
       1: {
@@ -59,7 +59,7 @@
         id: 3,
         description: audiobook,
       },
-    }
+    },
 
     authors: {
       1: {
@@ -71,7 +71,7 @@
         id: 2,
         name: "James Clear",
         biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement.",
-      }
+      },
     },
 
     users: {
@@ -84,7 +84,7 @@
         id: 8,
         username: "lisa88",
         authoredReviewsIds: [2],
-      }
+      },
     },
     reviews: {
       1: {
@@ -112,17 +112,17 @@
         book_id: 1,
       },
     },
-  
-    ui: {
-      loading: true/false
-    },
-
-    errors: {
-      signIn:[password must be longer than 6 in length].
-      signUp: ["Incorrect username/password combination"],
-      reviewForm: ["Review body cannot be blank"],
-    },
-
-    session: { currentUserId: 6 },
   },
+  
+  ui: {
+    loading: true/false
+  },
+
+  errors: {
+    signIn:[password must be longer than 6 in length].
+    signUp: ["Incorrect username/password combination"],
+    reviewForm: ["Review body cannot be blank"],
+  },
+
+  session: { currentUserId: 6 },
 }
