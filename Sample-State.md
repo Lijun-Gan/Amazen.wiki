@@ -65,7 +65,7 @@
       1: {
         id: 1,
         name: "Benjamin Graham",
-        biography: "Benjamin Graham,the father of value investing, has been an inspiration for many of today's most successful businesspeople.",
+        biography: "Benjamin Graham,the father of value investing, has been an inspiration for many successful businesspeople.",
       },
       2: {
         id: 2,
