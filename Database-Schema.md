@@ -42,7 +42,8 @@
 | description      | text      |                                |
 | category         | string    |                                |
 | publication_date | integer   | not null                       |
-| price            | integer   | not null                       |
+| price            | decimal   | not null                       |
+| format           | string    | not null                       |
 | publisher_id     | integer   | not null, indexed, foreign key |
 
 
