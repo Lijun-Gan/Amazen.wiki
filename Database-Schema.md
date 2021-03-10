@@ -62,7 +62,6 @@
 | id            | integer   | not null, primary key |
 | name          | string    | not null              |
 | Biography     | text      |                       |
-| Author_review | string    |                       |
 
 
 
