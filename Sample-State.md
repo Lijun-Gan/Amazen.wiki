@@ -1,5 +1,4 @@
 {
-
   entities: {
     books: {
       1: {
