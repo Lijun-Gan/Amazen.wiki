@@ -35,15 +35,15 @@
 
 ## Books
 
-|  Column Name | Data Type |             Details            |
-|:------------:|:---------:|:------------------------------:|
-| id           | integer   | not null, primary key          |
-| title        | string    | not null                       |
-| description  | text      |                                |
-| category     | string    |                                |
-| release_yr   | integer   | not null                       |
-| price        | integer   | not null                       |
-| publisher_id | integer   | not null, indexed, foreign key |
+|    Column Name   | Data Type |             Details            |
+|:----------------:|:---------:|:------------------------------:|
+|        id        |  integer  |      not null, primary key     |
+|       title      |   string  |            not null            |
+|    description   |    text   |                                |
+|     category     |   string  |                                |
+| publication_date |  integer  |            not null            |
+|       price      |  integer  |            not null            |
+|   publisher_id   |  integer  | not null, indexed, foreign key |
 
 
 ## Pictures
