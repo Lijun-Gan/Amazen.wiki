@@ -12,7 +12,7 @@
       2: {
         id: 2,
         title: "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad One",
-        description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day. James Clear, one of the world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.",
+        description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day.",
         category: "Psychology",
         Publication_date :October 16, 2018,
         author_id: 2,
@@ -64,12 +64,12 @@
       1: {
         id: 1,
         name: "Benjamin Graham",
-        biography: "Benjamin Graham (1894-1976), the father of value investing, has been an inspiration for many of today's most successful businesspeople. He is also the author of Securities Analysis and The Interpretation of Financial Statements.",
+        biography: "Benjamin Graham,the father of value investing, has been an inspiration for many of today's most successful businesspeople.",
       },
       2: {
         id: 2,
         name: "James Clear",
-        biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement. His work has appeared in the New York Times, Entrepreneur, Time, and on CBS This Morning. His website receives millions of visitors each month and hundreds of thousands subscribe to his popular email newsletter at jamesclear.com.",
+        biography: "James Clear is an author and speaker focused on habits, decision-making, and continuous improvement.",
       }
     },
 
@@ -89,7 +89,7 @@
       1: {
         id: 1,
         title: "Definitely not a beginners book!",
-        body: "I am sure this book is chalk full of good info! However it is certainly not a beginners book to investing. If you're like me and have no idea what the definition of terms like "net tangible assets", and "sub working capital" are it may be best to find a true beginners book as a prequel to this one. Lots of good info I cant yet understand.",
+        body: "I am sure this book is chalk full of good info! However it is certainly not a beginners book to investing.",
         rating: 4,
         author_id: 6,
         book_id: 1,
@@ -97,7 +97,7 @@
       2: {
         id: 2,
         title: "A methodical way to achieve long-term behaviour change.",
-        body: "I would highly recommend this book to anyone looking to improve and build good habits or stifle and destroy bad ones. As I have the audio version, one of the reasons I give the book 4/5 is due to the speed at which he speaks, which is not bad and I admit to being spoilt by the professional narrators of two other audiobooks in, Deep Work and Rejectionproof.",
+        body: "I would highly recommend this book to anyone looking to improve and build good habits or stifle and destroy bad ones.",
         rating: 4,
         author_id: 6,
         book_id: 2,
@@ -105,7 +105,7 @@
       3: {
         id: 3,
         title: "10/10 Great Book, Do Yourself the Favor of Buying the Paperback",
-        body: "This is a great book for anyone who is interested in introducing themselves into the world of investing, or wants to hone their skills and better themselves. Although, while a great book I would not recommend it to anyone who doesn't have the discipline to treat this book as a college textbook. ",
+        body: "This is a great book for anyone who is interested in introducing themselves into the world of investing.",
         rating: 5,
         author_id: 8,
         book_id: 1,
