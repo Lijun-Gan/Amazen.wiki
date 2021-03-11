@@ -22,3 +22,8 @@
 * POST /api/:book_id/reviews - creates a review
 * PATCH /api/:book_id/reviews/:id - edits a review
 * DELETE /api/:book_id/reviews/:id - deletes a review
+
+### Cart
+* GET /api/cart/:user_id - return cart items
+* POST /api/cart/:user_id - Add a book to cart
+* DELETE /api/cart/:user_id - Delete a book from cart
