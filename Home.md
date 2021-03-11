@@ -8,4 +8,4 @@ Welcome to the Amazen wiki!
 * [Database Schema](https://github.com/Lijun-Gan/Amazen/wiki/Database-Schema)
 * [Sample State](https://github.com/Lijun-Gan/Amazen/wiki/Sample-State)
 * [Frontend Routes](https://github.com/Lijun-Gan/Amazen/wiki/Frontend-Routes)
-* Backend Routes
+* [Backend Routes](https://github.com/Lijun-Gan/Amazen/wiki/Backend-Routes)
