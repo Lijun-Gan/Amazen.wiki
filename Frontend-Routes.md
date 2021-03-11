@@ -8,6 +8,20 @@
     * SessionForm
 
 * /users/:userId
-    * PorfileComponent
+    * Porfile
     * UserReviewIndex
-    * UserReviewItem
+
+* /cart
+    * CartIndex
+
+* /book/:book_id
+    * BookDetail
+    * BookReviewIndex
+
+* /reviews/new
+    * BookReviewForm
+
+* /reviews/:reviewId/edit
+    * BookReviewForm
+    
+
