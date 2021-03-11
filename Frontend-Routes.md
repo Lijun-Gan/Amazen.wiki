@@ -1,13 +1,13 @@
 *  /
-    Splash
+    * Splash
 
 * /signin
-    SessionForm
+    * SessionForm
 
 * /signup
-    SessionForm
+    * SessionForm
 
 * /users/:userId
-    PorfileComponent
-    UserReviewIndex
-    UserReviewItem
+    * PorfileComponent
+    * UserReviewIndex
+    * UserReviewItem
