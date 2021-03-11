@@ -2,4 +2,23 @@
 * GET / StaticPagesController#root
 
 ## API Endpoints
-* **Users**
+
+### session
+* POST /api/session - sign in 
+* DELETE /api/session - sign out
+
+### User
+* GET /api/users/:id - returns the specific user information of displayed posted reviews 
+
+### Books
+* GET /api/books - returns all books
+* GET /api/books/:id - returns book
+* POST /api/:books - adds a book
+* PATCH /api/book/:id - edits a book info
+* DELETE /api/book/:id - deletes a book
+
+### Reviews
+* GET /api/:book_id/reviews - returns all reviews for the specific book
+* POST /api/:book_id/reviews - creates a review
+* PATCH /api/:book_id/reviews/:id - edits a review
+* DELETE /api/:book_id/reviews/:id - deletes a review
