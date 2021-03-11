@@ -29,5 +29,10 @@
 
 * /:book_id/:reviewId/edit
     * BookReviewForm
+
+* /wishlists
+    * WishlistIndex
+
+* /wishlists
     
 
