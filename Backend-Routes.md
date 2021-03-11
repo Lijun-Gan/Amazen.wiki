@@ -13,9 +13,6 @@
 ### Books
 * GET /api/books - returns all books
 * GET /api/books/:id - returns book
-* POST /api/:books - adds a book
-* PATCH /api/book/:id - edits a book info
-* DELETE /api/book/:id - deletes a book
 
 ### Reviews
 * GET /api/:book_id/reviews - returns all reviews for the specific book
