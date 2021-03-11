@@ -14,14 +14,24 @@
 * /cart
     * CartIndex
 
-* /book
+* /books
     * bookIndex
 
-* /book/:book_id
+* /books/:book_id
     * BookDetail
     * BookReviewIndex
 
-* /:book_id/reviews/new
+* /books/new
+    * BookForm
+
+* /books/:book_id/edit
+    * BookForm
+
+
+* /books/:book_id/:reviewId/edit
+    * BookReviewForm
+
+* /books/:book_id/reviews/new
     * BookReviewForm
 
 * /:book_id/:reviewId/edit
