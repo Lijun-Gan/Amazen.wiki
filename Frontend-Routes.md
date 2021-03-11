@@ -15,22 +15,22 @@
     * `CartIndex`
 
 * `/books`
-    * bookIndex
+    * `bookIndex`
 
-* /books/:book_id
-    * BookDetail
-    * BookReviewIndex
+* `/books/:book_id`
+    * `BookDetail`
+    * `BookReviewIndex`
 
-* /books/:book_id/:reviewId/edit
-    * BookReviewForm
+* `/books/:book_id/:reviewId/edit`
+    * `BookReviewForm`
 
-* /books/:book_id/reviews/new
-    * BookReviewForm
+* `/books/:book_id/reviews/new`
+    * `BookReviewForm`
 
-* /:book_id/:reviewId/edit
-    * BookReviewForm
+* `/:book_id/:reviewId/edit`
+    * `BookReviewForm`
 
-* /wishlists
+* `/wishlists`
     * `WishlistIndex`
     
 
