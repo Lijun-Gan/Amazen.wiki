@@ -2,4 +2,4 @@
 * GET / StaticPagesController#root
 
 ## API Endpoints
-* ****Users
+* **Users**
