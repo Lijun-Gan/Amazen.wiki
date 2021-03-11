@@ -20,6 +20,12 @@
 * PATCH /api/:book_id/reviews/:id - edits a review
 * DELETE /api/:book_id/reviews/:id - deletes a review
 
+### Wishlist
+* GET /api/wishlists - return all wishlist
+* POST /api/wishlists - adds a wishlist
+* PATCH /api/wishlists/:id - edits a wishlist
+* DELETE /api/wishlists/:id - deletes a wishlist
+
 ### Cart
 * GET /api/cart/:user_id - return cart items
 * POST /api/cart/:user_id - Add a book to cart
