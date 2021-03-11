@@ -1,20 +1,20 @@
-*  /
-    * Splash
+*  `/`
+    * `Splash`
 
-* /signin
-    * SessionForm
+* `/signin`
+    * `SessionForm`
 
-* /signup
-    * SessionForm
+* `/signup`
+    * `SessionForm`
 
-* /users/:userId
-    * Porfile
-    * UserReviewIndex
+* `/users/:userId`
+    * `Porfile`
+    * `UserReviewIndex`
 
-* /cart
-    * CartIndex
+* `/cart`
+    * `CartIndex`
 
-* /books
+* `/books`
     * bookIndex
 
 * /books/:book_id
