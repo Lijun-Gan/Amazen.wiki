@@ -31,8 +31,6 @@
     * BookReviewForm
 
 * /wishlists
-    * WishlistIndex
-
-* /wishlists
+    * `WishlistIndex`
     
 
