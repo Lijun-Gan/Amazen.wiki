@@ -21,13 +21,6 @@
     * BookDetail
     * BookReviewIndex
 
-* /books/new
-    * BookForm
-
-* /books/:book_id/edit
-    * BookForm
-
-
 * /books/:book_id/:reviewId/edit
     * BookReviewForm
 
