@@ -86,7 +86,16 @@
         authoredReviewsIds: [2],
       }
     },
-    
+
+    carts: {
+      1: {
+            id: 1,
+            user_id: 1,
+            book_id: 1,
+            quantity: 1,
+          }
+      },
+
     reviews: {
       1: {
         id: 1,
@@ -114,14 +123,6 @@
       }
     },
 
-    carts: {
-      1: {
-            id: 1,
-            user_id: 1,
-            book_id: 1,
-            quantity: 1,
-          }
-      },
     
     whishLists: {
       1: {
