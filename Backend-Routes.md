@@ -12,7 +12,7 @@
 
 ### Book
 * `GET /api/books - returns all books`
-* `GET /api/books/:id - returns book`
+* `GET /api/books/:id - returns the specific book`
 
 ### Review
 * `GET /api/reviews - returns all reviews for the specific book`
