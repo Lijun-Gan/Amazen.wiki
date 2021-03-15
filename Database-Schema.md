@@ -44,8 +44,6 @@
 | description      | text      |                                |
 | category         | string    |                                |
 | publication_date | integer   | not null                       |
-| price            | decimal   | not null                       |
-| format           | string    | not null                       |
 | publisher_id     | integer   | not null, indexed, foreign key |
 
 
@@ -80,6 +78,16 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | description | string    | not null              |
+
+
+## Price
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| book_id     | integer   | not null, indexed     |
+| format_id   | integer   | not null, indexed     |
+| price       | decimal   | not null              |
 
 
 
