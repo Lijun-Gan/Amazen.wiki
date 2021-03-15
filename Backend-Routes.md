@@ -27,6 +27,6 @@
 * `DELETE /api/users/:userId/wishlists/:id - deletes a wishlist`
 
 ### Cart
-* `GET /api/cart/:user_id - return cart items`
-* `POST /api/cart/:user_id - Add a book to cart`
-* `DELETE /api/cart/:user_id - Delete a book from cart`
+* `GET /api/cart/:userId - return cart items`
+* `POST /api/cart/:userId - Add a book to cart`
+* `DELETE /api/cart/:userId - Delete a book from cart`
