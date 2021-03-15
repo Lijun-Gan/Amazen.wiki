@@ -64,14 +64,6 @@
 | name          | string    | not null              |
 | Biography     | text      |                       |
 
-## WishLists
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| book_id     | integer   | not null, indexed, unique |
-| user_id     | integer   | not null, indexed, unique |
-
 
 ## Format 
 | column name | data type | details               |
@@ -89,5 +81,14 @@
 | format_id   | integer   | not null, indexed     |
 | price       | decimal   | not null              |
 
+# Bonus
+
+## WishLists
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| book_id     | integer   | not null, indexed, unique |
+| user_id     | integer   | not null, indexed, unique |
 
 
