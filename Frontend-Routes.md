@@ -11,8 +11,8 @@
     * `Porfile`
     * `UserReviewIndex`
 
-* `/cart`
-    * `CartIndex`
+* `/users/:userId/cart`
+    * `UserCart`
 
 * `/books`
     * `bookIndex`
