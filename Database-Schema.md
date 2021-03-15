@@ -44,7 +44,7 @@
 | description      | text      |                                |
 | category         | string    |                                |
 | publication_date | integer   | not null                       |
-| publisher_id     | integer   | not null, indexed, foreign key |
+| author_id        | integer   | not null, indexed, foreign key |
 
 
 ## Pictures
