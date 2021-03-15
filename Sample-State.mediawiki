@@ -4,9 +4,9 @@
       1: {
         id: 1,
         title: "The Intelligent Investor: The Definitive Book on Value Investing",
-        description: ""This classic text is annotated to update Graham's timeless wisdom for today's market conditions.",
+        description: "This classic text is annotated to update Graham's timeless wisdom for today's market conditions.",
         category: "finance",
-        publication_date : February 21, 2006,
+        publication_date : "February 21, 2006",
         author_id: 1
       },
       2: {
@@ -14,7 +14,7 @@
         title: "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad One",
         description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day.",
         category: "Psychology",
-        publication_date :October 16, 2018,
+        publication_date: "October 16, 2018",
         author_id: 2,
       }
     },
@@ -24,40 +24,40 @@
         id: 1,
         book_id: 1,
         format_id: 1,
-        price: 10.49,
+        price: "10.49",
       },
       2: {
         id: 2,
         book_id: 1,
         format_id: 2,
-        price: 14.29,
+        price: "14.29",
       },
       3: {
         id: 3,
         book_id: 2,
         format_id: 1,
-        price: 12.99,
+        price: "12.99",
       },
       4: {
         id: 4,
         book_id: 2,
         format_id: 3,
-        price: 4.99,
+        price: "4.99",
       }
     },
 
     format: {
       1: {
         id: 1,
-        description: kindle,
+        description: "kindle",
       },
       2: {
         id: 2,
-        description: paperback,
+        description: "paperback",
       },
       3: {
         id: 3,
-        description: audiobook,
+        description: "audiobook",
       }
     },
 
