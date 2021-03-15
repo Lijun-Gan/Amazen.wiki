@@ -21,16 +21,16 @@
     * `BookDetail`
     * `BookReviewIndex`
 
-* `/books/:bookId/:reviewId/edit`
+* `/reviews/:id/edit`
     * `BookReviewForm`
 
-* `/books/:bookId/reviews/new`
+* `reviews/:id/new`
     * `BookReviewForm`
 
-* `/:bookIid/:reviewId/edit`
+* `/review/:id/edit`
     * `BookReviewForm`
 
-* `/users/:userId/wishlists`
+* `wishlists/:id`
     * `WishlistIndex`
     
 
