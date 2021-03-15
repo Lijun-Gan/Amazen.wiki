@@ -24,25 +24,25 @@
         id: 1,
         book_id: 1,
         format_id: 1,
-        price: 10.49,
+        price: 1049,
       },
       2: {
         id: 2,
         book_id: 1,
         format_id: 2,
-        price: 14.29,
+        price: 1429,
       },
       3: {
         id: 3,
         book_id: 2,
         format_id: 1,
-        price: 12.99,
+        price: 1299,
       },
       4: {
         id: 4,
         book_id: 2,
         format_id: 3,
-        price: 4.99,
+        price: 499,
       }
     },
 
@@ -58,6 +58,10 @@
       3: {
         id: 3,
         description: "audiobook",
+      },
+      4:{
+        id: 4,
+        description: "hardCopy,
       }
     },
 
