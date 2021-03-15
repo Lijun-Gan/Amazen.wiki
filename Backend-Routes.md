@@ -15,16 +15,16 @@
 * `GET /api/books/:id - returns book`
 
 ### Review
-* `GET /api/:book_id/reviews - returns all reviews for the specific book`
-* `POST /api/:book_id/reviews - creates a review`
-* `PATCH /api/:book_id/reviews/:id - edits a review`
-* `DELETE /api/:book_id/reviews/:id - deletes a review`
+* `GET /api/books/:bookId/reviews - returns all reviews for the specific book`
+* `POST /api/books/:bookId/reviews - creates a review`
+* `PATCH /api/books/:bookId/reviews/:id - edits a review`
+* `DELETE /api/books/:bookId/reviews/:id - deletes a review`
 
 ### Wishlist
-* `GET /api/wishlists - return all wishlist`
-* `POST /api/wishlists - adds a wishlist`
-* `PATCH /api/wishlists/:id - edits a wishlist`
-* `DELETE /api/wishlists/:id - deletes a wishlist`
+* `GET /api/users/:userId/wishlists - return all wishlist`
+* `POST /api/users/:userId/wishlists - adds a wishlist`
+* `PATCH /api/users/:userId/wishlists/:id - edits a wishlist`
+* `DELETE /api/users/:userId/wishlists/:id - deletes a wishlist`
 
 ### Cart
 * `GET /api/cart/:user_id - return cart items`
