@@ -24,25 +24,25 @@
         id: 1,
         book_id: 1,
         format_id: 1,
-        price: 1049,
+        price: "10.49",
       },
       2: {
         id: 2,
         book_id: 1,
         format_id: 2,
-        price: 1429,
+        price: "14.29",
       },
       3: {
         id: 3,
         book_id: 2,
         format_id: 1,
-        price: 1299,
+        price: "12.99",
       },
       4: {
         id: 4,
         book_id: 2,
         format_id: 3,
-        price: 499,
+        price: "4.99",
       }
     },
 
@@ -58,10 +58,6 @@
       3: {
         id: 3,
         description: "audiobook",
-      },
-      4:{
-        id: 4,
-        description: "hardcopy,
       }
     },
 
@@ -117,6 +113,15 @@
         book_id: 1,
       }
     },
+
+    carts: {
+      1: {
+            id: 1,
+            user_id: 1,
+            book_id: 1,
+            quantity: 1
+          }
+      },
     
     whishLists: {
       1: {
