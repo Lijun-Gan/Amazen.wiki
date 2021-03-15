@@ -68,8 +68,11 @@
 
 ## WishLists
 
-
-
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| book_id     | integer   | not null, indexed, unique |
+| user_id     | integer   | not null, indexed, unique |
 
 
 
