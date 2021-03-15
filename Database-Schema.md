@@ -79,9 +79,9 @@
 | id          | integer   | not null, primary key |
 | book_id     | integer   | not null, indexed     |
 | format_id   | integer   | not null, indexed     |
-| price       | decimal   | not null              |
+| price       | integer   | not null              |
 
-# Bonus
+# Bonus:
 
 ## WishLists
 
