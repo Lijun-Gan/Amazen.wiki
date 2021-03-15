@@ -34,6 +34,17 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+## cart_items:
+
+| column name | data type |           constraints          |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not null, primary key          |
+| book_id     | integer   | not null, foreign key          |
+| cart_id     | integer   | not null, indexed, foreign key |
+| quantity    | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
 
 ## Books
 
