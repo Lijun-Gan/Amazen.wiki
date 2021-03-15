@@ -1,5 +1,5 @@
 *  `/`
-    * `Splash`
+    * `HomePage`
 
 * `/signin`
     * `SessionForm`
@@ -17,20 +17,20 @@
 * `/books`
     * `bookIndex`
 
-* `/books/:book_id`
+* `/books/:bookId`
     * `BookDetail`
     * `BookReviewIndex`
 
-* `/books/:book_id/:reviewId/edit`
+* `/books/:bookId/:reviewId/edit`
     * `BookReviewForm`
 
-* `/books/:book_id/reviews/new`
+* `/books/:bookId/reviews/new`
     * `BookReviewForm`
 
-* `/:book_id/:reviewId/edit`
+* `/:bookIid/:reviewId/edit`
     * `BookReviewForm`
 
-* `/wishlists`
+* `/users/:userId/wishlists`
     * `WishlistIndex`
     
 
