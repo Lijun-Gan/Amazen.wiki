@@ -27,7 +27,7 @@ Amazen, an Amazon clone, is an online marketplace that allows users to browse, p
 * Amazen dispalyed recommended book based on the user's browser history analysis
 
 ## 8.Wishlist (3/20/2021)
-* Amazen allows user to add books to its wishLists
+* Amazen allows users to add books to their wishLists
 
 ## 9. Production README
 
