@@ -17,7 +17,7 @@
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
-| body        | text      | not null                       |
+| body        | string    | not null                       |
 | rating      | integer   | not null                       |
 | author_id   | integer   | not null, indexed, foreign key |
 | book_id     | integer   | not null, indexed, foreign key |
@@ -41,7 +41,7 @@
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
 | title            | string    | not null                       |
-| description      | text      |                                |
+| description      | string    |                                |
 | category         | string    |                                |
 | publication_date | integer   | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
@@ -62,7 +62,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name          | string    | not null              |
-| Biography     | text      |                       |
+| Biography     | string    |                       |
 
 
 ## Format 
