@@ -52,7 +52,7 @@
 | Column Name | Data Type |             Details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
-| image_url   | string    |                                |
+| image_url   | string    | not null                       |
 | book_id     | integer   | not null, indexed, foreign key |
 
 
