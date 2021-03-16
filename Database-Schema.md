@@ -54,7 +54,7 @@
 | title            | string    | not null                       |
 | description      | string    |                                |
 | category         | string    |                                |
-| publication_date | integer   | not null                       |
+| publication_date | date      | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
 
 
