@@ -20,5 +20,10 @@
 ### Bonus
 * `wishlists/:id`
     * `WishlistIndex`
+
+* `/users/:userId`
+    * `Porfile`
+    * `UserReviewIndex`
+
     
 
