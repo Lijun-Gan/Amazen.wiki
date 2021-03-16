@@ -34,7 +34,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## cart_items:
+## Cart_items:
 
 | column name | data type |           constraints          |
 |:-----------:|:---------:|:------------------------------:|
