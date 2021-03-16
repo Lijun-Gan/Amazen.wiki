@@ -24,6 +24,9 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* `user_id` references `users`
+* `book_id` references `books`
+
 ## CartItems:
 
 | column name | data type |           constraints          |
@@ -36,7 +39,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+* `user_id` references `users`
+* `book_id` references `books`
+* `cart_id` references `cartItems`
+ 
 ## Books
 
 | Column Name      | Data Type | Details                        |
@@ -49,6 +55,7 @@
 | image_url        | string    | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
 
+* `author_id` references `authors`
 
 ## Authors
 
@@ -67,6 +74,8 @@
 | book_format | string    | not null, indexed     |
 | price       | integer   | not null              |
 
+* `book_id` references `books`
+
 # Bonus:
 
 ## WishLists
@@ -77,4 +86,5 @@
 | book_id     | integer   | not null, indexed, unique |
 | user_id     | integer   | not null, indexed, unique |
 
-
+* `user_id` references `users`
+* `book_id` references `books`
