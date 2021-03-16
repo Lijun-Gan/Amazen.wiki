@@ -28,31 +28,31 @@
       1: {
         id: 1,
         book_id: 1,
-        format: "kindle",
+        book_format: "kindle",
         price: 1049,
       },
       2: {
         id: 2,
         book_id: 1,
-        format: "paperback",
+        book_format: "paperback",
         price: 1429,
       },
       3: {
         id: 3,
         book_id: 2,
-        format: "kindle",
+        book_format: "kindle",
         price: 1299,
       },
       4: {
         id: 4,
         book_id: 2,
-        format: "audiobook",
+        book_format: "audiobook",
         price: 499,
       },      
      5: {
         id: 5,
         book_id: 2,
-        format: "hardcopy",
+        book_format: "hardcopy",
         price: 1099,
       }
     },
