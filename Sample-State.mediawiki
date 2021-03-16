@@ -58,7 +58,11 @@
       3: {
         id: 3,
         description: "audiobook",
-      }
+      },
+      4: {
+        id: 4,
+        description: "hardcopy",
+      },
     },
 
     authors: {
