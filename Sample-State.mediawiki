@@ -8,7 +8,9 @@
         description: "This classic text is annotated to update Graham's timeless wisdom for today's market conditions.",
         category: "finance",
         publication_date : "February 21, 2006",
-        author_id: 1
+        image_url: "abc123",
+        author_id: 1,
+        price: [1,2],
       },
       2: {
         id: 2,
@@ -16,67 +18,43 @@
         description: "No matter your goals, Atomic Habits offers a proven framework for improving--every day.",
         category: "Psychology",
         publication_date: "October 16, 2018",
-        author_id: 2,
-      }
-    },
-
-    Pictures: {
-      1: {
-        id: 1,
-        book_id: 1,
-        image_url: "abc123",
-      },
-      2: {
-        id: 2,
-        book_id: 2,
         image_url: "abc456",
-      },
+        author_id: 2,
+        price: [3,4,5],
+      }
     },
 
     price: {
       1: {
         id: 1,
         book_id: 1,
-        format_id: 1,
+        format: "kindle",
         price: 1049,
       },
       2: {
         id: 2,
         book_id: 1,
-        format_id: 2,
+        format: "paperback",
         price: 1429,
       },
       3: {
         id: 3,
         book_id: 2,
-        format_id: 1,
+        format: "kindle",
         price: 1299,
       },
       4: {
         id: 4,
         book_id: 2,
-        format_id: 3,
+        format: "audiobook",
         price: 499,
+      },      
+     5: {
+        id: 5,
+        book_id: 2,
+        format: "hardcopy",
+        price: 1099,
       }
-    },
-
-    format: {
-      1: {
-        id: 1,
-        description: "kindle",
-      },
-      2: {
-        id: 2,
-        description: "paperback",
-      },
-      3: {
-        id: 3,
-        description: "audiobook",
-      },
-      4: {
-        id: 4,
-        description: "hardcopy",
-      },
     },
 
     authors: {
@@ -107,23 +85,17 @@
       }
     },
 
-    carts: {
-      1: {
-            id: 1,
-            user_id: 1,
-            book_id: 1,
-        }
-      },
-
-     cart_items: {
+     cart: {
        1: {
              id: 1,
              book_id: 1,
+             user_id: 1,
              cart_id: 1,
              quantity: 1,
            },
        2: {
              id: 2,
+             user_id: 1
              book_id: 2,
              cart_id: 1,
              quantity: 1,
@@ -158,7 +130,7 @@
     },
 
     
-    whishLists: {
+   whishLists(bonus): {
       1: {
         id: 1,
         user_id: 1,
@@ -170,7 +142,6 @@
         book_id: 2,
       }
     },
-
 
   },
   
@@ -184,5 +155,5 @@
     reviewForm: ["Review body cannot be blank"],
   },
 
-  session: { currentUserId: 6 }
+  session: { currentUserId: 1 }
 }
