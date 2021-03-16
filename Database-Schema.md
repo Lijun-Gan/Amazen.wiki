@@ -9,7 +9,6 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-|                 |           |                           |
 
 ## Reviews
 
@@ -65,7 +64,7 @@
 | name          | string    | not null              |
 | Biography     | string    |                       |
 
-## Price
+## Prices
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
