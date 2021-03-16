@@ -1,5 +1,7 @@
 *  `/`
-    * `HomePage`
+    * `recommendaded book`
+    * `discounted book`
+    * 'bookIndex'
 
 * `/signin`
     * `SessionForm`
@@ -7,29 +9,15 @@
 * `/signup`
     * `SessionForm`
 
-* `/users/:userId`
-    * `Porfile`
-    * `UserReviewIndex`
-
-* `/users/:userId/cart`
-    * `UserCart`
-
-* `/books`
-    * `bookIndex`
+* `/cart`
+    * `CerrentUserCart`
 
 * `/books/:bookId`
     * `BookDetail`
     * `BookReviewIndex`
-
-* `/reviews/:id/edit`
     * `BookReviewForm`
 
-* `reviews/:id/new`
-    * `BookReviewForm`
-
-* `/review/:id/edit`
-    * `BookReviewForm`
-
+### Bonus
 * `wishlists/:id`
     * `WishlistIndex`
     
