@@ -19,26 +19,17 @@
 | title       | string    | not null                       |
 | body        | string    | not null                       |
 | rating      | integer   | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| book_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-## Carts
-
-| Column Name | Data Type |             Details            |
-|:-----------:|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | book_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Cart_items:
+## CartItems:
 
 | column name | data type |           constraints          |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
 | book_id     | integer   | not null, foreign key          |
 | cart_id     | integer   | not null, indexed, foreign key |
 | quantity    | integer   | not null                       |
@@ -55,16 +46,8 @@
 | description      | string    |                                |
 | category         | string    |                                |
 | publication_date | date      | not null                       |
+| image_url        | string    | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
-
-
-## Pictures
-
-| Column Name | Data Type |             Details            |
-|:-----------:|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
-| image_url   | string    | not null                       |
-| book_id     | integer   | not null, indexed, foreign key |
 
 
 ## Authors
@@ -75,21 +58,13 @@
 | name          | string    | not null              |
 | Biography     | string    |                       |
 
-
-## Format 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| description | string    | not null              |
-
-
 ## Price
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | book_id     | integer   | not null, indexed     |
-| format_id   | integer   | not null, indexed     |
+| book_format | string    | not null, indexed     |
 | price       | integer   | not null              |
 
 # Bonus:
