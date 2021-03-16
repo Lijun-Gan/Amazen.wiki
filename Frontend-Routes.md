@@ -1,7 +1,7 @@
 *  `/`
     * `recommendaded book`
     * `discounted book`
-    * 'bookIndex'
+    * `bookIndex`
 
 * `/signin`
     * `SessionForm`
