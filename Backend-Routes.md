@@ -13,18 +13,17 @@
 
 ### Books
 * `GET /api/books - returns all books`
-* `GET /api/books/:id - returns the specific book`
+* `GET /api/books/:id - returns the specific book and its reviews`
 
 ### Reviews
-* `GET /api/reviews - returns all reviews for the specific book`
-* `POST /api/reviews - creates a review`
+* `POST /api/books/:bookId/reviews - creates a review`
 * `PATCH /api/reviews/:id/edit - edits a review`
 * `DELETE /api/reviews/:id - deletes a review`
 
 ### Carts
-* `GET /api/carts/:id - return current items in the cart`
-* `POST /api/carts/:id  - Add a book to the cart`
-* `DELETE /api/carts/:id  - Delete a book from cart`
+* `GET /api/carts - return current items in the cart for the current user`
+* `POST /api/carts/:bookId  - Add a book to the current user's cart`
+* `DELETE /api/carts/:bookId  - Delete a book from the current user's cart`
 
 ## Bonus:
 
