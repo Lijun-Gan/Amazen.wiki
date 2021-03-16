@@ -1,9 +1,9 @@
 ## HTML
-* `GET / StaticPagesController#root`
+* `GET / RootController#root`
 
 ## API Endpoints
 
-### session
+### Session
 * `POST /api/session - sign in` 
 * `DELETE /api/session - sign out`
 
