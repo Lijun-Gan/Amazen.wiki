@@ -74,13 +74,11 @@
       1: {
         id: 1,
         username: "andy66",
-        email: "andy@gmail.com",
         authoredReviewsIds: [1, 3],        
       },
       2: {
         id: 2,
         username: "lisa88",
-        email: "lisa@gmail.com",
         authoredReviewsIds: [2],
       }
     },
