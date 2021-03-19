@@ -1,5 +1,5 @@
 *  `/`
-    * `recommendaded book`
+    * `recommended book`
     * `discounted book`
     * `bookIndex`
 
@@ -10,7 +10,7 @@
     * `SessionForm`
 
 * `/cart`
-    * `CerrentUserCart`
+    * `CurrentUserCart`
 
 * `/books/:bookId`
     * `BookDetail`
@@ -22,7 +22,7 @@
     * `WishlistIndex`
 
 * `/users/:userId`
-    * `Porfile`
+    * `Profile`
     * `UserReviewIndex`
 
     
