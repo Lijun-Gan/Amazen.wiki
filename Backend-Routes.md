@@ -15,8 +15,8 @@
 * `GET /api/books/:id - returns the specific book and its reviews`
 
 ### Reviews
-* `POST /api/books/:bookId/reviews - creates a review`
-* `DELETE /api/reviews/:id - deletes a review`
+* `POST /api/books/:bookId/reviews - creates a book review`
+* `DELETE /api/reviews/:id - deletes a book review`
 
 ### Cart
 * `GET /api/cart - returns cart items to the current user's cart`
