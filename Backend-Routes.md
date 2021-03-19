@@ -19,14 +19,15 @@
 * `DELETE /api/reviews/:id - deletes a review`
 
 ### Cart
-* `GET /api/cart - return cart items to the current user's cart`
-* `POST /api/cart/:bookId  - add a book to the current user's cart`
-* `DELETE /api/cart/:bookId  - delete a book from the current user's cart`
+* `GET /api/cart - returns cart items to the current user's cart`
+* `POST /api/cart/:bookId  - adds a book to the current user's cart`
+* `PATCH /api/cart/edit  - edits books quantity in the current user's cart
+* `DELETE /api/cart/:bookId  - deletes a book from the current user's cart`
 
 ## Bonus:
 
 ### Wishlists
-* `GET /api/wishlists - return all wishlist`
+* `GET /api/wishlists - returns all wishlist`
 * `POST /api/wishlists - adds a wishlist`
 * `PATCH /api/wishlists/:id - edits a wishlist`
 * `DELETE /api/wishlists/:id - deletes a wishlist`
