@@ -16,7 +16,6 @@
 
 ### Reviews
 * `POST /api/books/:bookId/reviews - creates a review`
-* `PATCH /api/reviews/:id/edit - edits a review`
 * `DELETE /api/reviews/:id - deletes a review`
 
 ### Cart
