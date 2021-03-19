@@ -49,7 +49,7 @@
 | id               | integer   | not null, primary key          |
 | title            | string    | not null                       |
 | description      | string    |                                |
-| category         | string    |                                |
+| category         | string    | indexed                               |
 | publication_date | date      | not null                       |
 | image_url        | string    | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
@@ -74,6 +74,9 @@
 | price       | integer   | not null              |
 
 * `book_id` references `books`
+* `price` is stored in `centes`
+*  index on `[:book_id, :book_format]`, `unique: true'
+*  `book_format` inclusion: `{ in: paperback, kindle, audiobook, hardcopy }`
 
 # Bonus:
 
