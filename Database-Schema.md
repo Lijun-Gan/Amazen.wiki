@@ -74,7 +74,7 @@
 | price       | integer   | not null              |
 
 * `book_id` references `books`
-* `price` is stored in `centes`
+* `price` is stored in `cents`
 * `index on [:book_id, :book_format]`, `unique: true`
 * `book_format` inclusion: `{ in: paperback, kindle, audiobook, hardcopy }`
 
