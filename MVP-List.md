@@ -19,9 +19,9 @@ Amazen, an Amazon clone, is an online marketplace that allows users to browse, p
 * Amazen allows logged-in users to keep track of items in their shopping cart.
 * Amazen allows logged-in users to proceed to checkout
 
-## 6. Product Search & filter (03/23/2020)
-* Amazen provides a search bar for searching books by entering books' title and category 
-* Amazen allows users to filter books by category, publish year, format. 
+## 6. Book Search & filter (03/23/2020)
+* Amazen provides a search bar for searching books by entering books' title
+* Amazen allows users to filter books by category 
 
 ## 7.Production README
 
