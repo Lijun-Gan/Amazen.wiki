@@ -49,9 +49,9 @@
 | id               | integer   | not null, primary key          |
 | title            | string    | not null                       |
 | description      | string    |                                |
-| category         | string    | indexed                               |
-| publication_date | date      | not null                       |
-| image_url        | string    |                       |
+| category         | string    | indexed                        |
+| publication_date | date      |                                |
+| image_url        | string    |                                |
 | author_id        | integer   | not null, indexed, foreign key |
 
 * `author_id` references `authors`
