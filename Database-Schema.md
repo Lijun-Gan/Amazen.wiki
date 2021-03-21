@@ -72,12 +72,12 @@
 | id          | integer   | not null, primary key |
 | book_id     | integer   | not null, indexed     |
 | book_format | string    | not null, indexed     |
-| price       | integer   | not null              |
+| price       | float     | not null              |
 
 * `book_id` references `books`
-* `price` is stored in `cents`
+* `price` is stored in `dollars`
 * `index on [:book_id, :book_format]`, `unique: true`
-* `book_format` inclusion: `{ in: paperback, kindle, audiobook, hardcopy }`
+* `book_format` inclusion: `{ in: paperback, kindle, audiobook, hardcopy, audio CD }`
 
 
 # Bonus:
