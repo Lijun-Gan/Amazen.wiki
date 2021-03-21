@@ -63,7 +63,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name          | string    | not null              |
-| Biography     | string    |                       |
+| biography     | string    |                       |
 
 ## Prices
 
