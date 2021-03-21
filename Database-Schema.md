@@ -55,6 +55,7 @@
 | author_id        | integer   | not null, indexed, foreign key |
 
 * `author_id` references `authors`
+* `category` inclusion: `{ in: arts, biographies, business, children, cookbooks, history, literature, mystery, romance, fantasy, teens}`
 
 ## Authors
 
@@ -77,6 +78,7 @@
 * `price` is stored in `cents`
 * `index on [:book_id, :book_format]`, `unique: true`
 * `book_format` inclusion: `{ in: paperback, kindle, audiobook, hardcopy }`
+
 
 # Bonus:
 
