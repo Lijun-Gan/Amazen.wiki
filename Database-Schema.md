@@ -51,7 +51,7 @@
 | description      | string    |                                |
 | category         | string    | indexed                               |
 | publication_date | date      | not null                       |
-| image_url        | string    | not null                       |
+| image_url        | string    |                       |
 | author_id        | integer   | not null, indexed, foreign key |
 
 * `author_id` references `authors`
