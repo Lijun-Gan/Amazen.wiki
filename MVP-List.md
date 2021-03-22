@@ -7,19 +7,19 @@ Amazen, an Amazon clone, is an online marketplace that allows users to browse, p
 * Amazen provides a demo login to try all functionalities
 * Amazen requires users to log in in order to use certain features(using the shopping cart, post reviews & purchasing books)
 
-## 3. Individual Book Page (03/18/2020)
+## 3. Individual Book Page (03/21/2020)
 * Amazen presents individual book details, photos, customer reviews with the selected book title
 * Amazen allows Logged-in users can add the selected book to their cart
 
-## 4. Book Reviews (03/20/2020)
+## 4. Book Reviews (03/21/2020)
 * Amazen allows any users to view books' reviews
 * Amazen allows logged-in users to create, edit, or delete the book reviews that they authored
 
-## 5. Shopping Cart (03/21/2020)
+## 5. Shopping Cart (03/23/2020)
 * Amazen allows logged-in users to keep track of items in their shopping cart.
 * Amazen allows logged-in users to proceed to checkout
 
-## 6. Book Search & filter (03/23/2020)
+## 6. Book Search & filter (03/25/2020)
 * Amazen provides a search bar for searching books by entering books' title
 * Amazen allows users to filter books by category 
 
