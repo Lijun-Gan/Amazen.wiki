@@ -2,12 +2,12 @@ Amazen, an Amazon clone, is an online marketplace that allows users to browse, p
 
 ## 1. Hosting on Heroku (03/15/2021)
 
-## 2. New Account Creation, Login, and Guest/Demo Login (03/17/2020)
+## 2. New Account Creation, Login, and Guest/Demo Login (03/18/2020)
 * Amazen allows users to sign up, sign in, sign out
 * Amazen provides a demo login to try all functionalities
 * Amazen requires users to log in in order to use certain features(using the shopping cart, post reviews & purchasing books)
 
-## 3. Individual Book Page (03/21/2020)
+## 3. Individual Book Page (03/20/2020)
 * Amazen presents individual book details, photos, customer reviews with the selected book title
 * Amazen allows Logged-in users can add the selected book to their cart
 
