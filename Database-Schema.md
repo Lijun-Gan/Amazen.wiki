@@ -16,7 +16,7 @@
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
-| body        | string    | not null                       |
+| body        | text      | not null                       |
 | rating      | integer   | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
 | book_id     | integer   | not null, indexed, foreign key |
